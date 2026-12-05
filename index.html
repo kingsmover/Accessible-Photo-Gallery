@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>Interactive Wallpaper Gallery</h1>
+
+    <div id="image">
+      Hover over or tab to an image below to display here.
+    </div>
+
+    <div class="gallery">
+      <img class="preview" src="images/Heisenberg.jfif" alt="99.1% pure meth producer"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/Walter White.jfif" alt="Walt being Walt"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/catgun.jfif" alt="put your hands behind your back"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/wakeup.jfif" alt="Calm turquoise ocean waves hitting a sandy beach"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/patric.jfif" alt="Deep space nebula with glowing purple and blue stars"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+
+      <img class="preview" src="images/smile.jfif" alt="Winding desert highway under a golden sunset sky"
+           onmouseover="upDate(this)" onmouseleave="unDo()"
+           onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
