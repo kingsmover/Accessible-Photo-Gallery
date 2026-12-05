@@ -1,1 +1,0 @@
-# Accessible-Photo-Gallery
